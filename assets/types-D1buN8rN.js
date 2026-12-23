@@ -1,0 +1,1 @@
+var e=e=>e.clipToSlide!==!1;export{e as t};
